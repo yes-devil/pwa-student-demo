@@ -1,7 +1,7 @@
 {
   "name": "My Updates",
   "short_name": "Updates",
-  "start_url": "https://yes-devil.github.io/pwa-student-demo/",
+  "start_url": "/pwa-student-demo/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#fd0dc9",
